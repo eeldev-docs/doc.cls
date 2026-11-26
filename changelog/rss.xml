@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Common Loading Screen Changelog</title>
+        <link>https://cls.eeldev.com/changelog</link>
+        <description>Release notes for Common Loading Screen</description>
+        <lastBuildDate>Thu, 12 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.2.1]]></title>
+            <link>https://cls.eeldev.com/changelog/1-2-1</link>
+            <guid>https://cls.eeldev.com/changelog/1-2-1</guid>
+            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://cls.eeldev.com/changelog/1-2-1#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Built-in loading screen:</strong> leave <strong>Loading Screen Widget</strong> empty to get a ready-made loading screen without creating a widget. <strong>Choose between 5 layouts</strong> (Classic, Center, Letterbox, Sidebar, Minimal)</li>
+<li class=""><strong>Automatic progress</strong>
+To get a progress value without any code when a map is loaded, based on the map, streaming levels and shader precompilation</li>
+<li class=""><strong>Tips</strong>
+Add rotating tips in Project Settings and show them with <strong>Get Current Loading Screen Tip</strong> or the <strong>On Loading Screen Tip Changed</strong> event</li>
+<li class=""><strong>Image slideshow</strong>
+Show images with a crossfade behind your widget.</li>
+<li class=""><strong>Background music</strong>
+Play a sound with fade in and fade out while the loading screen is shown. The music continues across map loads.</li>
+<li class=""><strong>Press any key to continue</strong>
+Turn on <strong>Wait For Key Press</strong> to keep the loading screen up after a map has loaded until the player presses a key</li>
+<li class=""><strong>Fade in</strong>
+The loading screen widget can now fade in as well as out</li>
+<li class=""><strong>Change tips and images while the game runs</strong>
+New nodes <strong>Set Loading Screen Tips</strong>, <strong>Clear Loading Screen Tips</strong>, <strong>Set Loading Screen Images</strong> and <strong>Clear Loading Screen Images</strong></li>
+<li class=""><strong>More Map Overrides</strong>
+Each map can now also have its own tips, images and music.</li>
+<li class=""><strong>Richer splash screen</strong>
+Add a logo, a tip, the project version and the number of shaders left to compile</li>
+<li class="">The built-in loading screen settings are disabled when a <strong>Loading Screen Widget</strong> is set</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.2.0]]></title>
+            <link>https://cls.eeldev.com/changelog/1-2-0</link>
+            <guid>https://cls.eeldev.com/changelog/1-2-0</guid>
+            <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-2-0#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Fade out:</strong> the loading screen widget can now fade out instead of disappearing instantly. Set <strong>Loading Screen Fade Out Duration</strong> in Project Settings</li>
+<li class=""><strong>Minimum display time:</strong> set <strong>Minimum Loading Screen Display Time</strong> to keep the loading screen up for a minimum time once shown, so short loads no longer flicker.</li>
+<li class=""><strong>Map Overrides:</strong> use a different loading screen widget or different loading movies for specific maps</li>
+<li class=""><strong>Blocked Maps picker:</strong> choose blocked maps from a list instead of typing their names. The existing <strong>Blocked Map Names</strong> list still works</li>
+<li class="">A forgotten task can no longer keep the loading screen up forever</li>
+<li class=""><strong>New task nodes:</strong> <strong>Is Expired</strong> and <strong>Get Show Loading Screen Reason</strong></li>
+<li class=""><strong>On Loading Progress Changed:</strong> a new event on the Loading Screen Manager, so progress bars no longer need to poll every frame</li>
+<li class=""><strong>Localizable custom text:</strong> <strong>Set / Get Loading Screen Custom Display Text</strong> use Text instead of String</li>
+<li class=""><strong>Is Loading Screen Fading Out:</strong> a new node on the Loading Screen Manager</li>
+<li class="">Loading screen movies were played when loading a blocked map</li>
+<li class="">The extra hold time could apply when travelling to a blocked map</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.1.6]]></title>
+            <link>https://cls.eeldev.com/changelog/1-1-6</link>
+            <guid>https://cls.eeldev.com/changelog/1-1-6</guid>
+            <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-1-6#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Use Movie Player During Load Map</strong>
+Shows the loading screen widget with the Movie Player while a map loads, so animations keep playing during a blocking Open Level. <strong>Only used in packaged and standalone games</strong>.</li>
+<li class="">The console now works while the loading screen is shown</li>
+<li class="">The loading screen checks now run while the game is paused</li>
+<li class=""><strong>Blocked Map Names</strong> now also applies to seamless travel.</li>
+<li class="">The plugin’s content (default splash image and WBP_Loading) is now always cooked</li>
+<li class="">Possible crash in Set Loading Screen Custom Text when the world had no Game Instance</li>
+<li class=""><strong>Blocked Map Names</strong> didn’t match during a pending travel with URL options (for example <code>?listen</code>)</li>
+<li class=""><strong>Show Splash Screen Additional Secs</strong> was ignored in packaged builds</li>
+<li class="">The loading screen could be marked as visible without a widget when another plugin showed its own startup screen. It now waits until that screen is gone</li>
+<li class=""><strong>Get Current Loading Map</strong> and <strong>On Pre Load Map Triggered</strong> now give the map name without the PIE prefix.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.1.5]]></title>
+            <link>https://cls.eeldev.com/changelog/1-1-5</link>
+            <guid>https://cls.eeldev.com/changelog/1-1-5</guid>
+            <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-1-5#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a crash related issue when exiting the application
+<em>Thanks to Spinker on discord for identifying the issue</em></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.1.3]]></title>
+            <link>https://cls.eeldev.com/changelog/1-1-3</link>
+            <guid>https://cls.eeldev.com/changelog/1-1-3</guid>
+            <pubDate>Thu, 03 Apr 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-1-3#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed an issue related to “<strong>Show Loading Screen Additional Secs</strong>” that was causing Blocked Maps to be ignored
+<em>Thanks to biggumzzz for reporting this issue</em></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.1.1]]></title>
+            <link>https://cls.eeldev.com/changelog/1-1-1</link>
+            <guid>https://cls.eeldev.com/changelog/1-1-1</guid>
+            <pubDate>Thu, 07 Sep 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-1-1#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for Unreal Engine 5.3</li>
+<li class="">Fixed an issue when compiling the plugin in some configurations</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.1.0]]></title>
+            <link>https://cls.eeldev.com/changelog/1-1-0</link>
+            <guid>https://cls.eeldev.com/changelog/1-1-0</guid>
+            <pubDate>Wed, 25 Jan 2023 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-1-0#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Added the option to disable the Splash loading screen on game startup</li>
+<li class="">Fixed a few warnings when opening the settings dialogue</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.9]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-9</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-9</guid>
+            <pubDate>Wed, 16 Nov 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-9#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Added support for <strong>Unreal Engine 5.1</strong></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.8]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-8</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-8</guid>
+            <pubDate>Mon, 14 Nov 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-8#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed some Project Settings values not being saved on editor restart</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.7]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-7</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-7</guid>
+            <pubDate>Sun, 21 Aug 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-7#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed “Blocked Map Names” not blocking loading screen when using the “open level” command</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.6]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-6</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-6</guid>
+            <pubDate>Tue, 21 Jun 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-6#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed “<strong>Get Current Loading Map</strong>” when using Seamless travel</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Get Current Loading Map Blueprint node" src="https://cls.eeldev.com/assets/images/getcurrentloadingmap-0425a6b364ef9ab3252f9f7567f88406.png" width="705" height="380" class="img_ev3q"></p>
+<ul>
+<li class="">Added a new delegate that is fired when seamless travel is initialized</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Seamless travel event" src="https://cls.eeldev.com/assets/images/onseamlesstravel-506a92260fd4e27dd200c39ba4b72557.png" width="1025" height="658" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.5]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-5</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-5</guid>
+            <pubDate>Sat, 18 Jun 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-5#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a packaging error when using UE 4.26</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.4]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-4</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-4</guid>
+            <pubDate>Tue, 14 Jun 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-4#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Moved <strong>CommonLoadingScreen</strong> settings to it’s own module, existing <strong>DefaultGame.ini</strong> has to be updated to use the correct Settings</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="defaultgameini-updates">DefaultGame.ini updates<a href="https://cls.eeldev.com/changelog/1-0-4#defaultgameini-updates" class="hash-link" aria-label="Direct link to DefaultGame.ini updates" title="Direct link to DefaultGame.ini updates" translate="no">​</a></h2>
+<p>Update DefaultGame.ini config section for the loading screen to use the new settings module</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="old">Old<a href="https://cls.eeldev.com/changelog/1-0-4#old" class="hash-link" aria-label="Direct link to Old" title="Direct link to Old" translate="no">​</a></h3>
+<div class="language-ini codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#9CDCFE;--prism-background-color:#1E1E1E"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-ini codeBlock_bY9V thin-scrollbar" style="color:#9CDCFE;background-color:#1E1E1E"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#9CDCFE"><span class="token plain">[/Script/CommonLoadingScreen.CommonLoadingScreenSettings]</span><br></div><div class="token-line" style="color:#9CDCFE"><span class="token plain">CommonLoadingScreen.ShowLoadingScreenAdditionalSecs=3.000000</span><br></div><div class="token-line" style="color:#9CDCFE"><span class="token plain">LogLoadingScreenHeartbeatInterval=2.000000</span><br></div><div class="token-line" style="color:#9CDCFE"><span class="token plain">SplashScreenImage=/Game/testing_1.testing_1</span><br></div></code></pre></div></div>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://cls.eeldev.com/changelog/1-0-4#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h3>
+<div class="language-ini codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#9CDCFE;--prism-background-color:#1E1E1E"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-ini codeBlock_bY9V thin-scrollbar" style="color:#9CDCFE;background-color:#1E1E1E"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#9CDCFE"><span class="token plain">[/Script/CommonLoadingSettings.CommonLoadingScreenSettings]</span><br></div><div class="token-line" style="color:#9CDCFE"><span class="token plain">CommonLoadingScreen.ShowLoadingScreenAdditionalSecs=3.000000</span><br></div><div class="token-line" style="color:#9CDCFE"><span class="token plain">LogLoadingScreenHeartbeatInterval=2.000000</span><br></div><div class="token-line" style="color:#9CDCFE"><span class="token plain">SplashScreenImage=/Game/testing_1.testing_1</span><br></div></code></pre></div></div>
+<ul>
+<li class="">It’s now possible to customize the LOADING <strong>Splash Screen</strong> Text</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Custom splash text settings" src="https://cls.eeldev.com/assets/images/settings-6d4c3da882fb880894e550826a5c2b8d.png" width="985" height="761" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="Loading screen with custom text" src="https://cls.eeldev.com/assets/images/loading_game-e95bf8f67f3f509b6dad5612474704ed.png" width="1284" height="748" class="img_ev3q"></p>
+<ul>
+<li class="">Added 2 new events that are triggered when a new map is being loaded and has finished loading</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Map loading events" src="https://cls.eeldev.com/assets/images/Screenshot-2022-06-14-155825-a4bf0c4567bcf4adec76a955712a6f38.png" width="816" height="724" class="img_ev3q"></p>
+<ul>
+<li class="">Added a function to get the current map being loaded</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Current loading map example" src="https://cls.eeldev.com/assets/images/Screenshot-2022-06-14-155922-dff56c00c6044076b9173be8c246eab6.png" width="614" height="277" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.3]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-3</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-3</guid>
+            <pubDate>Mon, 06 Jun 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-3#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">
+<p>3 Splash Screens are now available
+Black
+Loading
+Image</p>
+<p><strong>Black</strong> is a black loading screen
+<strong>Loading</strong> is a loading screen with “<strong>LOADING…</strong>” in the middle
+<strong>Image</strong> will display a custom image in the center of the screen</p>
+</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Splash screen type options" src="https://cls.eeldev.com/assets/images/update_1-8d3b58fe665eb6076d1527d36a88ece0.png" width="714" height="190" class="img_ev3q"></p>
+<ul>
+<li class=""><strong>Splash Screen Configuration</strong> will appear when you have selected “<strong>IMAGE</strong>” as Splash Screen Type</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Image splash screen settings" src="https://cls.eeldev.com/assets/images/updated_2-1167a157aaf8db0bd5ff7eac0379dfa7.png" width="1330" height="762" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.2]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-2</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-2</guid>
+            <pubDate>Mon, 23 May 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-2#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Added the ability to block loading screen when loading specific maps/levels</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Blocked Map Names settings" src="https://cls.eeldev.com/assets/images/blocked-0f7745b34498c5f3631716cae4415343.png" width="1472" height="738" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.0.1]]></title>
+            <link>https://cls.eeldev.com/changelog/1-0-1</link>
+            <guid>https://cls.eeldev.com/changelog/1-0-1</guid>
+            <pubDate>Wed, 18 May 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-0-1#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed Common Loading Screen <strong>settings</strong> not updating in <strong>Project Settings</strong> on editor restart</li>
+<li class="">Fixed <strong>hiding</strong> the loading screen when running <strong>multiple clients</strong>/<strong>multiplayer</strong> in the editor</li>
+<li class="">Added a delegate callback that will fire when the loading screen Enters and Leaves the “<strong>Show Loading Screen Additional Secs</strong>” period</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Additional display time callback" src="https://cls.eeldev.com/assets/images/Screenshot-2022-05-18-014325-97c3388bc6973dda1de186caf92d83a3.png" width="1723" height="358" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="Additional display time Blueprint example" src="https://cls.eeldev.com/assets/images/Screenshot-2022-05-18-014205-aff77905ca3443f6add06c07589a7862.png" width="1105" height="598" class="img_ev3q"></p>
+<ul>
+<li class="">Added custom loading screen text that can be set instead of using the <strong>DebugReason</strong>
+This way you don’t have to mix Debug messages and real messages</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Custom loading screen text node" src="https://cls.eeldev.com/assets/images/custom_text-5b325f751d9c0188555c9cb070be7331.png" width="783" height="466" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="Custom loading screen text example" src="https://cls.eeldev.com/assets/images/custom_text_2-1c5a5151069ddf283cc21903c5abefe7.png" width="1206" height="548" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[4493],{2976:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/changelog/page/2","page":2,"postsPerPage":10,"totalPages":2,"totalCount":16,"previousPage":"/changelog","blogDescription":"Release notes for Common Loading Screen","blogTitle":"Common Loading Screen Changelog"}}')}}]);
