@@ -41,7 +41,7 @@ With **Wait For Key Press** on, the loading screen stays up after a map has load
 
 - It only applies when a map was loaded or travelled to, not to a loading screen shown on demand, and not on blocked maps.
 - **Is Waiting For Key Press** is true while it waits, and **On Waiting For Key Press Changed** fires when it starts and stops. Use them to show a prompt in your widget. The [built-in loading screen](/docfiles/getting_started/built-in-loading-screen) shows **Key Press Text**.
-- Call **Continue From Loading Screen** to continue from your own code, for example from a button.
+- Call **Continue From Loading Screen** to continue from your own code. With **Key Press Mode** set to **Continue From Widget**, the loading screen doesn't take the mouse and gamepad, so a button in your widget can call it. Set keyboard focus to the button, for example with **Set Keyboard Focus**, so a gamepad can use it.
 - A key that was held down before the wait started does not count, and neither does the console key.
 - If something asks for the loading screen again during the wait, the wait starts over when it is done.
 - In a multiplayer game the world keeps running while the player waits.
@@ -49,6 +49,10 @@ With **Wait For Key Press** on, the loading screen stays up after a map has load
 This example reacts when the wait starts and stops, and continues from your own code if the loading screen is waiting.
 
 ![Reacting to the wait and continuing from code](/img/bp-key-press.png)
+
+In a widget, connect a button's **On Clicked** to the same call. This example continues from a custom event, which shows the call on its own.
+
+![Calling Continue From Loading Screen from an event](/img/bp-continue-from-widget.png)
 
 ## Fading in
 With **Fade In Duration** set, the widget fades in over that many seconds, with the world still rendered behind it.

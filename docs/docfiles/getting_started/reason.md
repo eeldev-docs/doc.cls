@@ -49,3 +49,7 @@ The status text can't change while **Open Level** blocks the game thread. **Load
 This example binds the events for the status text, the tip and the progress. Replace the print nodes with **Set Text** and **Set Percent** in your widget.
 
 ![Binding the status text, tip and progress events](/img/bp-status-tips-progress.webp)
+
+While waiting for a key press, the **Gamepad Key Press Text** is used instead of **Key Press Text** when the player's last input came from a gamepad. If it is empty, **Key Press Text** is used. This example picks the text with **Is Using Gamepad**.
+
+![Choosing the key press text for keyboard or gamepad](/img/bp-gamepad-text.png)

@@ -13,6 +13,7 @@ The settings are in **Edit → Project Settings → Plugins → Common Loading S
 | Loading Screen Widget | None | The UMG widget shown as the loading screen. Leave it empty to use the [built-in loading screen](/docfiles/getting_started/built-in-loading-screen). A throbber is shown if the widget can't be loaded. |
 | Z Order | `10000` | The Z order of the widget in the viewport. Keep it higher than your other widgets. |
 | Automatic Progress | Off | Reports loading progress automatically when a map is loaded. See [Automatic progress](/docfiles/getting_started/progress#automatic-progress). |
+| Progress Smoothing | `0.0` | How fast the progress bar glides up to a new value, as a fraction of the bar per second. `0` jumps directly to each new value. Decreases always jump. See [Reading the progress](/docfiles/getting_started/progress). |
 
 ### Timing
 | Setting | Default | Description |
@@ -22,6 +23,7 @@ The settings are in **Edit → Project Settings → Plugins → Common Loading S
 | Fade In Duration | `0.0` | Seconds the widget fades in when the loading screen is shown. `0` shows it at once. See [Fading in](/docfiles/concepts/how-it-works#fading-in). |
 | Fade Out Duration | `0.0` | Seconds the widget fades out when the loading screen is hidden. `0` removes it at once. See [Fading out](/docfiles/concepts/how-it-works#fading-out). |
 | Wait For Key Press | Off | Keeps the loading screen up after a map has loaded until the player presses a key. See [Waiting for a key press](/docfiles/concepts/how-it-works#waiting-for-a-key-press). |
+| Key Press Mode | `Any Key` | `Any Key` continues on any key or mouse button. `Continue From Widget` only continues when your widget calls **Continue From Loading Screen**, so buttons in the widget can be clicked and used with a gamepad. |
 
 ### Status Text
 The text to show the player. See [Status text](/docfiles/getting_started/reason#status-text). All texts except the default are empty, and an empty text uses **Default Text**.
@@ -35,22 +37,26 @@ The text to show the player. See [Status text](/docfiles/getting_started/reason#
 | Compiling Shaders Text | Empty | Shown while shaders are precompiling. |
 | Finishing Text | Empty | Shown during **Additional Hold Time** and **Minimum Display Time**. |
 | Key Press Text | `Press any key to continue` | Shown while waiting for a key press. |
+| Gamepad Key Press Text | Empty | Shown while waiting for a key press when the last input was from a gamepad. Empty uses **Key Press Text**. |
 
 ## Built-in Loading Screen
 Used when **Loading Screen Widget** is empty, and can only be edited then. See [Built-in Loading Screen](/docfiles/getting_started/built-in-loading-screen).
 
 | Setting | Default | Description |
 |---|---|---|
-| Layout | `Classic` | `Classic`, `Center`, `Letterbox`, `Sidebar` or `Minimal`. |
+| Layout | `Classic` | `Classic`, `Center`, `Letterbox`, `Sidebar`, `Minimal`, `Card` or `Bottom Bar`. |
 | Title | Empty | A title, for example the name of the game. |
 | Show Tips | On | Shows the tips from **Tips**. |
 | Show Progress | On | Shows a progress bar and percentage while something reports progress. |
+| Show Map Info | On | Shows the **Map Name** and **Map Description** from the Map Override of the map being loaded. |
 
 ### Appearance
 | Setting | Default | Description |
 |---|---|---|
-| Spinner | `Ring` | `None`, `Ring`, `Throbber`, `Blocks`, `Bars` or `Image`. |
+| Spinner | `Ring` | `None`, `Ring`, `Throbber`, `Blocks`, `Bars`, `Dots`, `Line` or `Image`. |
 | Spinner Image | None | The Texture 2D for the `Image` spinner. |
+| Key Press Icon | None | Shown next to the status text while waiting for a key press. |
+| Gamepad Key Press Icon | None | Shown next to the status text while waiting for a key press when the last input was from a gamepad. Empty uses **Key Press Icon**. |
 | Logo | None | A logo to show. Not shown with `Minimal`. |
 | Logo Size | `128 x 128` | The size of the logo. |
 | Theme | `Dark` | `Dark`, `Light`, `Cinematic`, `Midnight` or `Custom`. |
@@ -66,6 +72,8 @@ Used when **Loading Screen Widget** is empty, and can only be edited then. See [
 | Shuffle Tips | On | Picks the tips in random order instead of the order in the list. |
 
 ### Slideshow
+**Preload Images** is on by default and loads all images when the game starts, so showing the loading screen never hitches. Turn it off to load the images of each loading screen when it is shown, which uses less memory between loading screens.
+
 | Setting | Default | Description |
 |---|---|---|
 | Images | Empty | Images to show behind the widget. See [Slideshow](/docfiles/getting_started/tips-slideshow-music#slideshow). |
@@ -105,6 +113,8 @@ Used when **Loading Screen Widget** is empty, and can only be edited then. See [
 | Blocked Maps | Empty | Same as **Blocked Map Names**, but you pick the maps from a list instead of typing their names. Both lists are used. |
 
 ### Map Overrides
+Each map can also have a **Map Name** and a **Map Description**, which the built-in loading screen shows when **Show Map Info** is on.
+
 Use a different widget, movies, tips, images or music while a specific map loads. Add one entry per map.
 
 | Field | Description |

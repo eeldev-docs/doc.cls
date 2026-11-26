@@ -15,6 +15,7 @@ Call **Get Loading Progress** on the Loading Screen Manager, for example in a bi
 - It never goes backwards while the loading screen is shown, so the bar doesn't jump back when a new task starts.
 - It is set to `1` when nothing needs the loading screen anymore, for example during **Additional Hold Time**.
 - It is set back to `-1` when the loading screen is hidden.
+- With **Progress Smoothing** in Project Settings, the bar glides up to a new value instead of jumping. Decreases still jump.
 
 When several objects report progress, the total is their average.
 

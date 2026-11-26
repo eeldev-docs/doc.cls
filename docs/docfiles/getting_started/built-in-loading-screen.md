@@ -17,6 +17,8 @@ The settings are under **Built-in Loading Screen** in Project Settings.
 | `Letterbox` | Logo and title in a band at the top, the rest in a band at the bottom. |
 | `Sidebar` | Everything in a panel on the left side. |
 | `Minimal` | Only the status and spinner in the bottom right corner. |
+| `Card` | Everything in a centered panel. |
+| `Bottom Bar` | The tip, status and spinner in a band along the bottom, with the rest of the screen free. |
 
 ## Spinners
 | Spinner | Description |
@@ -27,15 +29,23 @@ The settings are under **Built-in Loading Screen** in Project Settings.
 | `Blocks` | Bouncing blocks. |
 | `Bars` | Bars that grow and shrink. |
 | `Image` | Your own Texture 2D, set in **Spinner Image**, rotating. `Ring` is used if the image is not set. |
+| `Dots` | Dots that pulse one after another. |
+| `Line` | A line that moves back and forth, without a percentage. |
 
 ## Color themes
 Choose `Dark`, `Light`, `Cinematic` or `Midnight`. With `Custom` you set the background, panel, text and accent colors yourself.
 
 ## Content
 - **Title** and **Logo** are optional.
+- **Map Name** and **Map Description** come from the Map Override of the map being loaded, when **Show Map Info** is on.
 - The **status text** is `Loading...` by default. See [Status Text](/docfiles/getting_started/reason#status-text) for how to show what the game is doing, or your own text.
 - **Tips** come from [Tips](/docfiles/getting_started/tips-slideshow-music#tips).
 - The **progress bar** and percentage are shown while something reports progress. Turn on [Automatic Progress](/docfiles/getting_started/progress#automatic-progress) to get progress without code.
 - A [slideshow](/docfiles/getting_started/tips-slideshow-music#slideshow) replaces the background color.
+- With **Key Press Mode** set to **Continue From Widget**, the whole screen is a button, so a click continues. **Key Press Icon** and **Gamepad Key Press Icon** are shown next to the status text while waiting.
+
+This example prints the map name and description of the loading map's Map Override. In a widget, bind the same two functions to a Text block instead of using **Print Text**.
+
+![Reading the map name and description](/img/bp-map-info.png)
 
 The logo and spinner image must be included in your packaged build, in the same way as the images for the slideshow.
