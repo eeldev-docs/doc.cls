@@ -20,9 +20,7 @@ Call **Show Loading Screen** with a reason. The loading screen stays up until **
 
 ### Blueprint example
 
-With Common Loading Screen enabled in UE 5.8, extract the Actor Blueprint into `Content/Documentation` and place **BP_LoadingScreenExamples** in a level. [Download the example Blueprint](/downloads/loading-screen-blueprint-examples-ue58.zip).
-
-Open its **Event Graph**. **Event BeginPlay** calls **Show Loading Screen** with the reason `Preparing the scene`. After a two-second **Delay**, **Hide Loading Screen** releases the manual request. In your own graph, call **Hide Loading Screen** when the work finishes.
+In an Actor Blueprint, connect **Event BeginPlay** to **Show Loading Screen** with the reason `Preparing the scene`. After a two-second **Delay**, **Hide Loading Screen** releases the manual request. In your own graph, call **Hide Loading Screen** when the work finishes.
 
 ## Loading Screen Process Task
 Call **Create Loading Screen Process Task** with a reason. The loading screen is shown until you call **Unregister** on the returned task.

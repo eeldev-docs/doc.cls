@@ -54,9 +54,9 @@ The logo and spinner image must be included in your packaged build, in the same 
 
 ## Example: pause on arrival and continue from a widget
 
-[Download the UE 5.8 example widget](/downloads/loading-screen-continue-widget-ue58.zip). Extract the asset into `Content/Documentation` in a project with Common Loading Screen enabled.
+In your own Widget Blueprint, add two Text Blocks for the map title and description, and a Button with a Continue label. Connect the nodes as shown below.
 
-1. In the plugin settings, set **Loading Screen Widget** to **WBP_LoadingScreenCommitExamples**. Enable **Wait For Key Press**, select **Continue From Widget**, and enable **Show Mouse Cursor While Waiting** and **Pause Game While Waiting**.
+1. In the plugin settings, set **Loading Screen Widget** to your widget class. Enable **Wait For Key Press**, select **Continue From Widget**, and enable **Show Mouse Cursor While Waiting** and **Pause Game While Waiting**.
 2. Under **Map Overrides**, select the destination map and enter a display name and description. The widget reads both from the Loading Screen Manager on **Event Construct** and displays them above the button.
 3. Open the map in a standalone game. When loading finishes, the screen stays visible and gameplay pauses. Click **Continue**. The button's **On Clicked** event calls **Continue If Waiting**, which checks **Is Waiting for Key Press** before calling **Continue from Loading Screen**. The manager releases the wait and any pause it applied. In multiplayer, only the server can pause the game.
 
