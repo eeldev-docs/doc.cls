@@ -19,6 +19,14 @@ Call **Open Level Async** from any Blueprint with a world context, with the map 
 ULoadingScreenManager::K2_OpenLevelAsync(this, TSoftObjectPtr<UWorld>(FSoftObjectPath(TEXT("/Game/Maps/MyMap.MyMap"))), TEXT(""));
 ```
 
+## Blueprint example
+
+With Common Loading Screen enabled in UE 5.8, extract the Actor Blueprint into your project's `Content/Documentation` folder. [Download the example Blueprint](/downloads/loading-screen-blueprint-examples-ue58.zip).
+
+Open **BP_LoadingScreenExamples → Travel to Example Map**. The function gets the **Loading Screen Manager** and checks **Is Opening Level Async**. If a load is already running, the function returns. Otherwise it calls **Open Level Async** on the same manager.
+
+Select one of your own maps on the **Level** pin (the example project uses `/Game/Maps/Test_2`). To try it, place the actor in your level and call **Travel to Example Map** on that instance from a button or trigger. Use a standalone or packaged game to see background loading.
+
 ## Good to know
 - A second call while a map is loading is ignored, and a warning is logged.
 - If the package can't be loaded, the call is cancelled with a warning and the current map stays.

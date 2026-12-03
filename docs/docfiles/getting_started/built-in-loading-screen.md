@@ -51,3 +51,15 @@ This example prints the map name and description of the loading map's Map Overri
 The built-in loading screen is also used when your **Loading Screen Widget** can't be loaded, and by the Movie Player while a map loads, unless **Allow Widget On Movie Player Thread** is on.
 
 The logo and spinner image must be included in your packaged build, in the same way as the images for the slideshow.
+
+## Example: pause on arrival and continue from a widget
+
+[Download the UE 5.8 example widget](/downloads/loading-screen-continue-widget-ue58.zip). Extract the asset into `Content/Documentation` in a project with Common Loading Screen enabled.
+
+1. In the plugin settings, set **Loading Screen Widget** to **WBP_LoadingScreenCommitExamples**. Enable **Wait For Key Press**, select **Continue From Widget**, and enable **Show Mouse Cursor While Waiting** and **Pause Game While Waiting**.
+2. Under **Map Overrides**, select the destination map and enter a display name and description. The widget reads both from the Loading Screen Manager on **Event Construct** and displays them above the button.
+3. Open the map in a standalone game. When loading finishes, the screen stays visible and gameplay pauses. Click **Continue**. The button's **On Clicked** event calls **Continue If Waiting**, which checks **Is Waiting for Key Press** before calling **Continue from Loading Screen**. The manager releases the wait and any pause it applied. In multiplayer, only the server can pause the game.
+
+![Event Construct sets the map title, description, and Continue label. Clicking the button calls Continue If Waiting.](/img/bp-map-override-continue-widget.png)
+
+To try full-path matching, give two maps with the same asset name in different folders different display names in **Map Overrides**. Open each map and check its title in the widget. Then enter the full package path of one map in **Blocked Map Names**, for example `/Game/Tutorial/Lobby`. Automatic loading skips the screen for that map. The other Lobby still shows its own title.
