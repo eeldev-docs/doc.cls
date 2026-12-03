@@ -4,10 +4,40 @@
         <title>Common Loading Screen Changelog</title>
         <link>https://cls.eeldev.com/changelog</link>
         <description>Release notes for Common Loading Screen</description>
-        <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Common Loading Screen 1.3.1]]></title>
+            <link>https://cls.eeldev.com/changelog/1-3-1</link>
+            <guid>https://cls.eeldev.com/changelog/1-3-1</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://cls.eeldev.com/changelog/1-3-1#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Pause Game While Waiting</strong>
+Pauses the game while the loading screen waits for a key press, so enemies, timers and physics don't run behind it. Only the server or a standalone game can pause</li>
+<li class=""><strong>Movies in subfolders</strong>
+Movies can now be in subfolders of <code>Content/Movies</code>. Enter the path without the extension, for example <code>Intro/MyMovie</code></li>
+<li class=""><strong>Maps by full path</strong>
+<strong>Blocked Map Names</strong> accepts the full path of a map, for example <code>/Game/Maps/MainMenu</code>. Map Overrides and Blocked Maps now tell apart maps with the same name in different folders</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://cls.eeldev.com/changelog/1-3-1#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Blocked maps</strong> work the same for Open Level, server travel and seamless travel. The automatic checks never show the loading screen on a blocked map, while Show Loading Screen, tasks, the Loading Process Interface and Watchers still can. See <a class="" href="https://cls.eeldev.com/docfiles/concepts/how-it-works#blocked-maps">Blocked maps</a></li>
+<li class="">The default texts (<strong>Default Text</strong>, <strong>Key Press Text</strong>, the splash screen <strong>Loading Text</strong> and <strong>Shader Progress Text</strong>) can now be translated</li>
+<li class="">The progress percentage in the built-in loading screen is formatted for the current language</li>
+<li class=""><strong>Log Heartbeat Interval</strong> is now off by default</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://cls.eeldev.com/changelog/1-3-1#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class="">The game could hang when <strong>Wait For Movies To Complete</strong> was on and the movies looped and could not be skipped. The setting is now ignored and greyed out for that combination, and a warning is logged. This also applies to the splash screen</li>
+<li class="">With <strong>Key Press Mode</strong> set to Continue From Widget, keyboard focus went to a part of the loading screen that can't take focus, so the gamepad did nothing. The built-in loading screen now focuses its continue button, and your own widget gets focus directly</li>
+<li class="">Map Overrides and blocked maps could match the wrong map when two maps had the same name in different folders</li>
+<li class="">On a client, a blocked map could still show the loading screen after it had loaded, while the Game State replicated</li>
+</ul>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Common Loading Screen 1.3.0]]></title>
             <link>https://cls.eeldev.com/changelog/1-3-0</link>
