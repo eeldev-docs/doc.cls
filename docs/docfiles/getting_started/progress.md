@@ -33,6 +33,7 @@ Turn on **Automatic Progress** in Project Settings to get a progress value witho
 | Shaders | 20% | How many shaders from the shader pipeline cache have been precompiled. |
 
 - It is not used for blocked maps, or for a loading screen shown without a map load.
+- With [Open Level Async](/docfiles/getting_started/open-level-async), the map part follows the real loading of the map package.
 - It starts at `0` and counts as one reporter. Anything else that reports progress is averaged with it.
 - The loading screen does not wait for shaders to finish. If it is hidden earlier, the progress goes to `1` at that point.
 
@@ -59,5 +60,5 @@ virtual bool GetLoadingProgress(float& OutProgress) const override
 ```
 
 :::info
-The progress is updated each frame while the game thread is running. A map that loads with **Open Level** blocks the game thread, so the value stands still during the map load itself, also with **Automatic Progress**. Use the progress for what happens after the map has loaded, for example streaming, data from a server or spawning.
+The progress is updated each frame while the game thread is running. A map that loads with **Open Level** blocks the game thread, so the value stands still during the map load itself, also with **Automatic Progress**. Use the progress for what happens after the map has loaded, for example streaming, data from a server or spawning. To get real progress during the map load too, open the map with [Open Level Async](/docfiles/getting_started/open-level-async).
 :::

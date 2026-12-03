@@ -38,7 +38,16 @@ You configure the plugin in **Edit → Project Settings → Plugins → Common L
 
 - **Wait For Key Press**
 
-  Keeps the loading screen up after a map has loaded until the player presses a key.
+  Keeps the loading screen up after a map has loaded until the player presses a key. **Key Press Mode**, **Show Mouse Cursor While Waiting**, **Input Mode After Waiting** and **Pause Game While Waiting** control how the wait works. See [Waiting for a key press](/docfiles/concepts/how-it-works#waiting-for-a-key-press).
+
+### Streaming
+- **Wait For World Partition Streaming**
+
+  Keeps the loading screen up until the World Partition cells around the player have loaded. See [World Partition](/docfiles/concepts/how-it-works#world-partition).
+
+- **Wait For Streaming Instead Of Hold Time**
+
+  Holds the loading screen until texture streaming and shader precompiling are done, instead of for a fixed **Additional Hold Time**.
 
 ### Status Text
 The texts that tell the player what the game is doing. See [Status Text](/docfiles/getting_started/reason#status-text).
@@ -56,7 +65,7 @@ The layout, title, spinner, logo and colors of the [built-in loading screen](/do
 
 - **Blocked Map Names**
 
-  Maps that never show a loading screen when they are loaded, by name.
+  Maps that never show a loading screen when they are loaded, by name or full path.
 
 - **Blocked Maps**
 

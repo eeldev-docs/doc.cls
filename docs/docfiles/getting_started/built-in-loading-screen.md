@@ -42,10 +42,12 @@ Choose `Dark`, `Light`, `Cinematic` or `Midnight`. With `Custom` you set the bac
 - **Tips** come from [Tips](/docfiles/getting_started/tips-slideshow-music#tips).
 - The **progress bar** and percentage are shown while something reports progress. Turn on [Automatic Progress](/docfiles/getting_started/progress#automatic-progress) to get progress without code.
 - A [slideshow](/docfiles/getting_started/tips-slideshow-music#slideshow) replaces the background color.
-- With **Key Press Mode** set to **Continue From Widget**, the whole screen is a button, so a click continues. **Key Press Icon** and **Gamepad Key Press Icon** are shown next to the status text while waiting.
+- With **Key Press Mode** set to **Continue From Widget**, the whole screen is a button, so a click continues. The button gets keyboard focus while waiting, so it can be pressed with a gamepad or the keyboard too. **Key Press Icon** and **Gamepad Key Press Icon** are shown next to the status text while waiting.
 
 This example prints the map name and description of the loading map's Map Override. In a widget, bind the same two functions to a Text block instead of using **Print Text**.
 
 ![Reading the map name and description](/img/bp-map-info.png)
+
+The built-in loading screen is also used when your **Loading Screen Widget** can't be loaded, and by the Movie Player while a map loads, unless **Allow Widget On Movie Player Thread** is on.
 
 The logo and spinner image must be included in your packaged build, in the same way as the images for the slideshow.
