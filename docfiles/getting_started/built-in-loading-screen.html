@@ -10,7 +10,7 @@
 
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="/assets/css/styles.2a38c35a.css">
-<script src="/assets/js/runtime~main.fd0df03f.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.0703f3f6.js" defer="defer"></script>
 <script src="/assets/js/main.8da84a6f.js" defer="defer"></script>
 </head>
 <body>
@@ -58,9 +58,9 @@
 <p>The built-in loading screen is also used when your <strong>Loading Screen Widget</strong> can&#x27;t be loaded, and by the Movie Player while a map loads, unless <strong>Allow Widget On Movie Player Thread</strong> is on.</p>
 <p>The logo and spinner image must be included in your packaged build, in the same way as the images for the slideshow.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="example-pause-on-arrival-and-continue-from-a-widget">Example: pause on arrival and continue from a widget<a href="#example-pause-on-arrival-and-continue-from-a-widget" class="hash-link" aria-label="Direct link to Example: pause on arrival and continue from a widget" title="Direct link to Example: pause on arrival and continue from a widget" translate="no">​</a></h2>
-<p><a href="/assets/files/loading-screen-continue-widget-ue58-9b7ab44fbe9dadf8514707a4b746f23b.zip" target="_blank" class="">Download the UE 5.8 example widget</a>. Extract the asset into <code>Content/Documentation</code> in a project with Common Loading Screen enabled.</p>
+<p>In your own Widget Blueprint, add two Text Blocks for the map title and description, and a Button with a Continue label. Connect the nodes as shown below.</p>
 <ol>
-<li class="">In the plugin settings, set <strong>Loading Screen Widget</strong> to <strong>WBP_LoadingScreenCommitExamples</strong>. Enable <strong>Wait For Key Press</strong>, select <strong>Continue From Widget</strong>, and enable <strong>Show Mouse Cursor While Waiting</strong> and <strong>Pause Game While Waiting</strong>.</li>
+<li class="">In the plugin settings, set <strong>Loading Screen Widget</strong> to your widget class. Enable <strong>Wait For Key Press</strong>, select <strong>Continue From Widget</strong>, and enable <strong>Show Mouse Cursor While Waiting</strong> and <strong>Pause Game While Waiting</strong>.</li>
 <li class="">Under <strong>Map Overrides</strong>, select the destination map and enter a display name and description. The widget reads both from the Loading Screen Manager on <strong>Event Construct</strong> and displays them above the button.</li>
 <li class="">Open the map in a standalone game. When loading finishes, the screen stays visible and gameplay pauses. Click <strong>Continue</strong>. The button&#x27;s <strong>On Clicked</strong> event calls <strong>Continue If Waiting</strong>, which checks <strong>Is Waiting for Key Press</strong> before calling <strong>Continue from Loading Screen</strong>. The manager releases the wait and any pause it applied. In multiplayer, only the server can pause the game.</li>
 </ol>

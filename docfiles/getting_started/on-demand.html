@@ -10,7 +10,7 @@
 
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="/assets/css/styles.2a38c35a.css">
-<script src="/assets/js/runtime~main.fd0df03f.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.0703f3f6.js" defer="defer"></script>
 <script src="/assets/js/main.8da84a6f.js" defer="defer"></script>
 </head>
 <body>
@@ -49,8 +49,7 @@
 <li class="">To start something when the loading screen has completely gone, bind <strong>On Loading Screen Fully Hidden</strong> on the Loading Screen Manager. It fires after the fade out.</li>
 </ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="blueprint-example">Blueprint example<a href="#blueprint-example" class="hash-link" aria-label="Direct link to Blueprint example" title="Direct link to Blueprint example" translate="no">​</a></h3>
-<p>With Common Loading Screen enabled in UE 5.8, extract the Actor Blueprint into <code>Content/Documentation</code> and place <strong>BP_LoadingScreenExamples</strong> in a level. <a href="/assets/files/loading-screen-blueprint-examples-ue58-0d741a6c38904fea04ad058c85c68065.zip" target="_blank" class="">Download the example Blueprint</a>.</p>
-<p>Open its <strong>Event Graph</strong>. <strong>Event BeginPlay</strong> calls <strong>Show Loading Screen</strong> with the reason <code>Preparing the scene</code>. After a two-second <strong>Delay</strong>, <strong>Hide Loading Screen</strong> releases the manual request. In your own graph, call <strong>Hide Loading Screen</strong> when the work finishes.</p>
+<p>In an Actor Blueprint, connect <strong>Event BeginPlay</strong> to <strong>Show Loading Screen</strong> with the reason <code>Preparing the scene</code>. After a two-second <strong>Delay</strong>, <strong>Hide Loading Screen</strong> releases the manual request. In your own graph, call <strong>Hide Loading Screen</strong> when the work finishes.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="loading-screen-process-task">Loading Screen Process Task<a href="#loading-screen-process-task" class="hash-link" aria-label="Direct link to Loading Screen Process Task" title="Direct link to Loading Screen Process Task" translate="no">​</a></h2>
 <p>Call <strong>Create Loading Screen Process Task</strong> with a reason. The loading screen is shown until you call <strong>Unregister</strong> on the returned task.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="player-controller-example">Player Controller Example<a href="#player-controller-example" class="hash-link" aria-label="Direct link to Player Controller Example" title="Direct link to Player Controller Example" translate="no">​</a></h2>
