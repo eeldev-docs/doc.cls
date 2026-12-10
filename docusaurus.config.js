@@ -54,9 +54,8 @@ const config = {
             description: 'Release notes for Common Loading Screen',
           },
         },
-        gtag: {
-          trackingID: 'G-QBJTMVCFTG',
-          anonymizeIP: true,
+        googleTagManager: {
+          containerId: 'GTM-TN72M5QZ',
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
